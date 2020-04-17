@@ -2,4 +2,4 @@
 
 ## Firmware Discussion Minutes
 
-2020-04-14 @marcel12bell @mattikra (Press Every Key) @a2800276 (Press Every Key)
+[2020-04-14](2020_04_14-Protokoll) @marcel12bell @mattikra (Press Every Key) @a2800276 (Press Every Key)
